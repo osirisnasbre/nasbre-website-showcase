@@ -42,6 +42,12 @@ On phones, the home page keeps a proposal button at the bottom of the screen. It
 
 The featured selection and the larger collection share a card component. Each instance receives the project content in both languages, its position in the list and a setting that controls how many early images receive loading priority. The card derives its destination and display title from the project data. Its entire surface acts as one link, so clicking the image and clicking the project title lead to the same destination.
 
+<p align="center">
+  <img src="assets/musa-rio.jpg" width="240" alt="Musa Rio tote, sunglasses and drink arranged on a sunlit table">
+  <img src="assets/the-simple-gym.jpg" width="240" alt="Rows of white The Simple Gym bags against a warm gold backdrop">
+  <br><em>Musa Rio and The Simple Gym. Both photographs start in portrait orientation before the card crops them to fit the screen.</em>
+</p>
+
 A narrow phone gives a card nearly the entire width of the screen. A desktop grid gives each project a fraction of a much larger window. The image frame switches from a wide video proportion on small screens to a four-to-three proportion as the layout widens. The image fills the available space, so a visitor may see a different crop of the same artwork on each device.
 
 When a project has a cover image, a gradient darkens the lower portion where text sits over the artwork. The upper part remains clear. That distinction lets a bright photograph or illustration keep its character while giving the title a more predictable background. The gradient is decorative and stays out of the accessibility tree.
