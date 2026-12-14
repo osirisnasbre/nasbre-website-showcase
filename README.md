@@ -2,20 +2,20 @@
 
 # NASBRE Website
 
-**Technology** · TypeScript, React and Next.js
+A bilingual portfolio built with **Next.js 16, React 19, TypeScript, Tailwind CSS 4 and Framer Motion**.
 
-## Overview
+## From a service to a case study
 
-Visitors can explore NASBRE’s services, browse selected work and open a detailed case study before getting in touch. Team pages introduce the people behind the work. A language switch lets readers move between Brazilian Portuguese and English, and a theme control lets them adjust the appearance of the site.
+Visitors can browse services, open a project card and read the technical case study on its own page. Team profiles, partner information, frequently asked questions and contact options give visitors context before they get in touch.
 
-## Design challenge
+## Switching languages without losing the page
 
-A short heading in one language can take an extra line in another. The design has to accommodate both versions across navigation, project cards and larger headlines. Shared components handle text sizing and transitions, while page titles and the document language follow the reader’s selection.
+A short English heading may take another line in Brazilian Portuguese. Shared text components handle those differences as the navigation, cards and headlines change language.
 
-## Why there is no download
+| User action | Interface response |
+| --- | --- |
+| Switch between Portuguese and English | Visible copy, the page title and the document language update together. |
+| Return to the site | The saved language preference is restored. |
+| Change the theme | The transition takes reduced-motion and forced-color preferences into account. |
 
-The site brings together NASBRE’s visual identity, team profiles and project material. Those elements are specific to the published website and aren’t packaged for reuse as a theme.
-
----
-
-**Project showcase** · This repository contains only the project description. The source and release files are private.
+The design work includes both the public pages and the reusable components that keep them consistent.
