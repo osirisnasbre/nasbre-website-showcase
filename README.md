@@ -8,6 +8,8 @@ A bilingual portfolio built with **Next.js 16, React 19, TypeScript, Tailwind CS
 
 Visitors can browse services, open a project card and read the technical case study on its own page. Team profiles, partner information, frequently asked questions and contact options give visitors context before they get in touch.
 
+The home page puts selected work near the top and follows it with partners, contact options and common questions. The header and other shared navigation stay in place across routes. A persistent contact action lets someone reach out without having to find the end of a long page.
+
 ## Switching languages without losing the page
 
 A short English heading may take another line in Brazilian Portuguese. Shared text components handle those differences as the navigation, cards and headlines change language.
@@ -18,4 +20,16 @@ A short English heading may take another line in Brazilian Portuguese. Shared te
 | Return to the site | The saved language preference is restored. |
 | Change the theme | The transition takes reduced-motion and forced-color preferences into account. |
 
-The design work includes both the public pages and the reusable components that keep them consistent.
+### Making room for both translations
+
+Consider a row of cards where an English label fits on one line and its Portuguese equivalent takes two. If the label changes height during a language switch, the rest of the row moves with it.
+
+For text that needs a stable footprint, a shared React component places both translations in the same CSS grid cell. Both contribute to its dimensions. Only the selected language is visible. The alternate text is hidden from screen readers and cannot intercept a click or be selected. As the viewport narrows, the browser can measure the two translations again without a fixed height for every breakpoint.
+
+### Keeping the browser in sync
+
+The language preference is stored in a cookie so the server can set the document language on the first response. After a switch, the client updates that attribute and the browser tab title. A case study gets its own localized title based on the current route.
+
+### A theme switch with a fallback
+
+On supported browsers, the theme toggle uses the View Transitions API for a radial reveal. If the API is unavailable, the page is hidden or the visitor prefers reduced motion, the new colors can take effect immediately. The preference persists across visits. Framer Motion also follows the user's motion setting across the component tree.
