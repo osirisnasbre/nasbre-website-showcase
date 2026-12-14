@@ -6,7 +6,13 @@ NASBRE is a bilingual portfolio for visitors who want to explore completed work,
 
 One of the most interesting problems was what happens to the rest of a page when just a few words change. A translated heading might need a second line. A longer button label can push its neighbors sideways. On a phone, a small movement can put a different control under someone's finger just as they reach for it. Those details influenced how I built the cards, navigation, language switch and animations.
 
-**Built with** · Next.js 16, React 19, TypeScript, Tailwind CSS 4 and Framer Motion
+![NASBRE homepage with floating navigation, language selector and theme switch](docs/images/nasbre-home.png)
+
+| Technology | Role |
+| --- | --- |
+| Next.js 16 and React 19 | Route visitors between the homepage and case studies, sharing one card component across both listings. |
+| TypeScript and Tailwind CSS 4 | Define the data each card receives and adapt the layout across screen sizes. |
+| Framer Motion | Animate section entrances and transitions between interface states. |
 
 <table>
 <tr>
@@ -41,12 +47,6 @@ On phones, the home page keeps a proposal button at the bottom of the screen. It
 ## Designing a project card for different screens
 
 The featured selection and the larger collection share a card component. Each instance receives the project content in both languages, its position in the list and a setting that controls how many early images receive loading priority. The card derives its destination and display title from the project data. Its entire surface acts as one link, so clicking the image and clicking the project title lead to the same destination.
-
-<p align="center">
-  <img src="assets/musa-rio.jpg" width="240" alt="Musa Rio tote, sunglasses and drink arranged on a sunlit table">
-  <img src="assets/the-simple-gym.jpg" width="240" alt="Rows of white The Simple Gym bags against a warm gold backdrop">
-  <br><em>Musa Rio and The Simple Gym. Both photographs start in portrait orientation before the card crops them to fit the screen.</em>
-</p>
 
 A narrow phone gives a card nearly the entire width of the screen. A desktop grid gives each project a fraction of a much larger window. The image frame switches from a wide video proportion on small screens to a four-to-three proportion as the layout widens. The image fills the available space, so a visitor may see a different crop of the same artwork on each device.
 
