@@ -4,11 +4,11 @@
 
 A bilingual portfolio built with **Next.js 16, React 19, TypeScript, Tailwind CSS 4 and Framer Motion**.
 
-## From a service to a case study
+## From the home page to a case study
 
-Visitors can browse services, open a project card and read the technical case study on its own page. Team profiles, partner information, frequently asked questions and contact options give visitors context before they get in touch.
+Visitors can browse featured work, open a project card and read the technical case study on its own page. Team profiles, partner information, frequently asked questions and contact options give visitors context before they get in touch.
 
-The home page puts selected work near the top and follows it with partners, contact options and common questions. The header and other shared navigation stay in place across routes. A persistent contact action lets someone reach out without having to find the end of a long page.
+The home page puts selected work near the top and follows it with partners, contact options and common questions. The header and other shared navigation stay in place across routes. On mobile, a persistent WhatsApp button lets visitors request a proposal from anywhere on the home page.
 
 ## Switching languages without losing the page
 
@@ -16,7 +16,7 @@ A short English heading may take another line in Brazilian Portuguese. Shared te
 
 | User action | Interface response |
 | --- | --- |
-| Switch between Portuguese and English | Visible copy, the page title and the document language update together. |
+| Switch between Portuguese and English | Visible copy, localized page titles and the document language update together. |
 | Return to the site | The saved language preference is restored. |
 | Change the theme | The transition takes reduced-motion and forced-color preferences into account. |
 
